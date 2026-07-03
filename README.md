@@ -73,28 +73,55 @@ Me importa que se vea bien y que esté bien hecho, pero sobre todo me importa qu
 
 ---
 
-### Productos y cosas que estoy construyendo
+---
 
-No todo lo que hago vive en repos públicos. También me gusta construir productos propios, probar ideas y llevarlas lo más lejos posible.
+### Productos, trabajo y cosas que estoy construyendo
 
-> #### 🧠 [Leneo](https://leneo.app/)
-> Plataforma de evaluación asistida con IA para educación.
->
-> La idea es ayudar a instituciones, docentes y equipos de formación a revisar actividades, generar retroalimentación y trabajar con criterios más claros sin hacer todo manualmente.
->
-> **Estado:** producto en desarrollo/validación comercial, con enfoque en Moodle, API e integraciones a medida.
+No todo lo que hago vive en repos públicos. Muchas cosas están en productos privados, integraciones con clientes o ideas propias que voy empujando poco a poco.
 
-> #### 🍽️ [Amigapp](https://amig.app/)
-> Producto para negocios y restaurantes que quieren tener menú digital, QR, enlaces para redes y una experiencia más simple para sus clientes.
->
-> Nació como una forma de ayudar a negocios pequeños a digitalizar su menú sin complicarse con sistemas enormes.
->
-> **Estado:** producto publicado/MVP activo, todavía en evolución.
+---
 
-> #### 🐝 [Beessync](https://beessync.com/)
-> Espacio donde voy armando productos, experimentos y herramientas propias junto con mi equipo.
->
-> Algunas ideas empiezan como templates, bots o prototipos rápidos, y otras van tomando forma de producto real.
->
-> **Estado:** en construcción constante.
+#### 🧬 [Maat](https://www.maatai.com/)
+
+Trabajo en **Maat**, una startup mexicana que construye tecnología para hacer más simples procesos que suelen ser lentos o burocráticos: trámites, onboarding, verificación de identidad, automatización e integraciones.
+
+Ahí me he metido en varias capas del producto: frontend, mobile, SDKs, microfrontends, APIs, reportes, archivos, cloud e integraciones con terceros.
+
+`identity` `onboarding` `automation` `SDKs` `mobile` `APIs` `cloud` `AI`
+
+**Estado:** productos privados en uso real.
+
+---
+
+#### 🧠 [Leneo](https://leneo.app/)
+
+Producto de evaluación asistida con IA para educación. La idea es ayudar a instituciones, docentes y equipos de formación a revisar actividades, generar retroalimentación y trabajar con criterios más claros sin hacer todo manualmente.
+
+`AI` `education` `Moodle` `API` `assessment`
+
+**Estado:** en desarrollo y validación comercial.
+
+---
+
+#### 🍽️ [Amigapp](https://amig.app/)
+
+Producto para negocios y restaurantes que quieren tener menú digital, QR, enlaces para redes y una experiencia más simple para sus clientes.
+
+Nació como una forma de ayudar a negocios pequeños a digitalizar su menú sin complicarse con sistemas enormes.
+
+`restaurants` `QR` `menus` `SaaS` `small business`
+
+**Estado:** MVP publicado, todavía en evolución.
+
+---
+
+#### 🐝 [Beessync](https://beessync.com/)
+
+Espacio donde voy armando productos, experimentos y herramientas propias junto con mi equipo.
+
+Algunas ideas empiezan como templates, bots o prototipos rápidos, y otras van tomando forma de producto real.
+
+`products` `templates` `bots` `experiments` `team`
+
+**Estado:** en construcción constante.
 
